@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "PharmaNear",
+    "slug": "pharmanear",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F6E4F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pharmanear.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "PharmaNear uses your location to find nearby pharmacies.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "PharmaNear uses your location to find nearby pharmacies."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F6E4F"
+      },
+      "package": "com.pharmanear.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-location",
+      [
+        "react-native-maps",
+        {
+          "googleMapsApiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      ]
+    ],
+    "extra": {
+      "geoapifyApiKey": "",
+      "overpassMirrorUrl": "https://overpass.kumi.systems/api/interpreter",
+      "dutyDataSource": "community"
+    }
+  }
+}

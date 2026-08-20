@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/my_Startup/pharma_project && npm install 2>&1)",
+      "Bash(cd:*)",
+      "Bash(cd /c/my_Startup/pharma_project && npm install --legacy-peer-deps 2>&1)",
+      "Bash(cd /c/my_Startup/pharma_project && node --version && npx expo --version 2>&1)",
+      "Bash(true:*)",
+      "Bash(head:*)",
+      "Bash(grep:*)",
+      "Bash(python3:*)",
+      "Bash(cd /c/my_Startup/pharma_project && npx expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context react-native-maps --legacy-peer-deps 2>&1)",
+      "Bash(cd /c/my_Startup/pharma_project && npx expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context react-native-maps -- --legacy-peer-deps 2>&1)",
+      "Bash(node:*)",
+      "Bash(curl -s --max-time 45 \"http://localhost:8081/node_modules/expo/AppEntry.bundle?platform=ios&dev=true&hot=false&lazy=true\" 2>&1 | python3 -c \"\nimport sys, json\nraw = sys.stdin.read\\(\\)\ntry:\n    d = json.loads\\(raw\\)\n    if 'type' in d or 'errors' in d:\n        print\\('ERROR:', d.get\\('message',''\\)[:400]\\)\n    else:\n        print\\('OK - bundle returned JSON \\(no errors detected\\)'\\)\nexcept:\n    if raw.startswith\\('var'\\) or '__d\\(' in raw or raw.startswith\\('!\\('\\):\n        print\\('BUNDLE OK - valid JS received, length:', len\\(raw\\)\\)\n    else:\n        print\\('UNKNOWN:', raw[:200]\\)\n\" 2>&1)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(kill 1532:*)",
+      "Bash(cd /c/my_Startup/pharma_project && npm show \"react-native-reanimated@3.17.x\" version 2>&1)",
+      "Bash(cd /c/my_Startup/pharma_project && npm show \"react-native-reanimated@4.1.5\" peerDependencies 2>&1)",
+      "Bash(tail:*)"
+    ]
+  }
+}
